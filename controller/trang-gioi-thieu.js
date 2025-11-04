@@ -1,0 +1,1 @@
+function TrangGioiThieuController($http, $scope) { }

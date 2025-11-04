@@ -1,0 +1,66 @@
+<div class="container">
+    <div class="row">
+        <h3 class="col-sm-6 offset-sm-4">Quản Lý Loại Sản Phẩm</h3>
+        <div class="col-sm-6 offset-sm-3">
+            <form class="form-group" name="form" ng-submit="onSubmit($event)">
+                <lable>ID:</lable>
+                <input type="number" class="form-control" name="id" ng-model="acc.id" required />
+                <!-- <label>Image</label>
+                <input ng-modol="p.img" class="form-control" type="text" value="" required> -->
+                <label>Loại</label>
+                <input class="form-control" type="text" name="ten" value="" ng-model="acc.loai" required>
+                <!-- <label>Số lượng</label>
+                <input class="form-control" type="number" name="soLuong" value="" ng-model="acc.soLuong" required><br> -->
+
+                <button class="btn btn-primary" type="submit">Thêm</button>
+                <button ng-click="update()" class="btn btn-primary" type="button">Sửa</button>
+                <button class="btn btn-primary" type="button">Xóa</button>
+                <button ng-click="clear()" class="btn btn-primary" type="button">Clear</button>
+            </form>
+        </div>
+    </div>
+    <br>
+    <div class="row">
+        <div class="col-sm-6 offset-sm-3">
+            <table class="table table-bordered">
+                <thead>
+                    <tr>
+                        <td>ID</td>
+                        <!-- <td>Image</td> -->
+                        <td>Loại</td>
+                        <!-- <td>Số Lượng</td> -->
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr ng-repeat="acc in lstAccount">
+                        <td>{{acc.id}}</td>
+                        <!-- <td><img src="/GD3_CRUD/ASM/image/{{p.img}}" width="180" height="220" alt=""></td> -->
+                        <td>{{acc.loai}}</td>
+                        <!-- <td>{{acc.soLuong}}</td> -->
+                        <td><button ng-click="select($index)">Sửa</button></td>
+                        <td><button ng-click="delete($index)">Xóa</button></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+    <!-- <script>
+        var app = angular.module("appBH", [ngRoute]);
+        app.controller("ProductController", function ($scope) {
+            $scope.$parent.product = {};
+            $scope.$parent.list_products = [
+                {
+                    img: "/GD3_CRUD/ASM/image/ao.jpg",
+                    ten: "Áo thun nam nữ tay lỡ unisex form rộng CAPMAN Hàn Quốc Siêu Đẹp áo phông basic tee mùa hè 307 hot trend Mizk Store",
+                    gia: 150000
+                }
+            ];
+        })
+        $scope.save = function () {
+            $scope.list_products.push(angular.copy($scope.product))
+        }
+        $scope.clear = function () {
+            $scope.product = {};
+        }
+    </script> -->
+</div>

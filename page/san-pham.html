@@ -1,0 +1,120 @@
+<body>
+    <nav class="navbar bg-light">
+        <h4>Danh mục</h4>
+        <div class="container-fluid">
+            <ul class="navbar-nav filter-button-group">
+                <li class="nav-item">
+                    <button class="nav-link btn btn-info text-white active-filter-btn" data-filter="*">Tất cả</button>
+                </li><br>
+                <li class="nav-item">
+                    <button class="nav-link btn btn-info text-white best" data-filter=".best">Áo loại 1</button>
+                </li><br>
+                <li class="nav-item">
+                    <button class="nav-link btn btn-info text-white" data-filter=".feat">Áo loại 2</button>
+                </li><br>
+                <li class="nav-item">
+                    <button class="nav-link btn btn-info text-white" data-filter=".new">Áo loại 3</button>
+                </li>
+            </ul>
+            <div class="card-group" style="width: 70rem;">
+                <div class="card best">
+                    <a class="nav-link active" aria-current="page" href="#chi-tiet-san-pham">
+                        <img src="/GD3_CRUD/ASM/image/ao.jpg" class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title text-dark">Áo thun nam nữ tay lỡ unisex form rộng CAPMAN Hàn Quốc
+                                Siêu Đẹp áo
+                                phông basic tee mùa hè 307 hot trend Mizk Store</h5>
+                            <h5 class="card-text text-danger text-center">150000đ</h5>
+                        </div>
+                    </a>
+                    <div class="card-footer">
+                    </div>
+                </div>
+                <div class="card best">
+                    <a class="nav-link active" aria-current="page" href="#chi-tiet-san-pham">
+                        <img src="/GD3_CRUD/ASM/image/ao.jpg" class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title text-dark">Áo thun nam nữ tay lỡ unisex form rộng CAPMAN Hàn Quốc
+                                Siêu Đẹp áo
+                                phông basic tee mùa hè 307 hot trend Mizk Store</h5>
+                            <h5 class="card-text text-danger text-center">150000đ</h5>
+                        </div>
+                    </a>
+                    <div class="card-footer">
+                    </div>
+                </div>
+                <div class="card best">
+                    <a class="nav-link active" aria-current="page" href="#chi-tiet-san-pham">
+                        <img src="/GD3_CRUD/ASM/image/ao.jpg" class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title text-dark">Áo thun nam nữ tay lỡ unisex form rộng CAPMAN Hàn Quốc
+                                Siêu Đẹp áo
+                                phông basic tee mùa hè 307 hot trend Mizk Store</h5>
+                            <h5 class="card-text text-danger text-center">150000đ</h5>
+                        </div>
+                    </a>
+                    <div class="card-footer">
+                    </div>
+                </div>
+                <div class="card feat">
+                    <a class="nav-link active" aria-current="page" href="#chi-tiet-san-pham">
+                        <img src="/GD3_CRUD/ASM/image/ao.jpg" class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title text-dark">Áo thun nam nữ tay lỡ unisex form rộng CAPMAN Hàn Quốc
+                                Siêu Đẹp áo
+                                phông basic tee mùa hè 307 hot trend Mizk Store</h5>
+                            <h5 class="card-text text-danger text-center">150000đ</h5>
+                        </div>
+                    </a>
+                    <div class="card-footer">
+                    </div>
+                </div>
+                <div class="card new">
+                    <a class="nav-link active" aria-current="page" href="#chi-tiet-san-pham">
+                        <img src="/GD3_CRUD/ASM/image/ao.jpg" class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title text-dark">Áo thun nam nữ tay lỡ unisex form rộng CAPMAN Hàn Quốc
+                                Siêu Đẹp áo
+                                phông basic tee mùa hè 307 hot trend Mizk Store</h5>
+                            <h5 class="card-text text-danger text-center">150000đ</h5>
+                        </div>
+                    </a>
+                    <div class="card-footer">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </nav>
+    <script>
+        $(document).ready(function () {
+            // Xử lý sự kiện click trên nút "Tất cả"
+            $(".filter-button-group button[data-filter='*']").click(function () {
+                $(".card-group .card").show();
+            });
+
+            // Xử lý sự kiện click trên nút "Bán chạy nhất"
+            $(".filter-button-group button[data-filter='.best']").click(function () {
+                $(".card-group .card").hide();
+                $(".card-group .card.best").show();
+            });
+
+            // Xử lý sự kiện click trên nút "Đặc sắc"
+            $(".filter-button-group button[data-filter='.feat']").click(function () {
+                $(".card-group .card").hide();
+                $(".card-group .card.feat").show();
+            });
+
+            // Xử lý sự kiện click trên nút "Hàng mới về"
+            $(".filter-button-group button[data-filter='.new']").click(function () {
+                $(".card-group .card").hide();
+                $(".card-group .card.new").show();
+            });
+        });
+    </script>
+    <!-- <div class="container-fluid mt-3">
+        <h3>Thanh điều hướng theo chiều dọc</h3>
+        <p>Kiểu thanh điểu hướng này cũng được đặt ở phía trên đầu của trang.</p>
+    </div> -->
+
+</body>

@@ -1,0 +1,35 @@
+<div ng-controller="sanPhamDaMuaController">
+    <!-- <form ng-submit="onSubmit($event)">
+        <lable>Thông tin sản phẩm:</lable>
+        <input type="text" ng-model="acc.id" /><br>
+        <lable>Đơn giá:</lable>
+        <input type="text" ng-model="acc.name" /><br>
+        <lable>Số lượng:</lable>
+        <input type="number" ng-model="acc.email" /><br>
+        <lable>Thành tiền:</lable>
+        <input type="text" ng-model="acc.password" /><br>
+        <button type="submit">Thêm</button>
+    </form> -->
+    <h4>Sản phẩm bạn đã mua</h4>
+    <table class="table table-bordered">
+        <thead>
+            <tr>
+                <th>Thông tin sản phẩm</th>
+                <th>Đơn giá</th>
+                <th>Số lượng</th>
+                <th>Thành tiền</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr ng-repeat="acc in lstAccount">
+                <td>{{acc.id}}</td>
+                <td>{{acc.name}}</td>
+                <td>{{acc.email}}</td>
+                <td>{{acc.password}}</td>
+                <td>
+                    <button ng-click="delete($index)">Xóa</button>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</div>

@@ -1,0 +1,1 @@
+function TrangChuController($http, $scope) { }

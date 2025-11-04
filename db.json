@@ -1,0 +1,94 @@
+{
+  "posts": [
+    {
+      "id": 1,
+      "title": "json-server",
+      "author": "typicode"
+    }
+  ],
+  "comments": [
+    {
+      "id": 1,
+      "body": "some comment",
+      "postId": 1
+    }
+  ],
+  "profile": {
+    "name": "typicode"
+  },
+  "ban-hang": [
+    {
+      "id": 1,
+      "ten": "Áo thun",
+      "gia": 150
+    },
+    {
+      "id": 2,
+      "ten": "Áo thun",
+      "gia": 150
+    },
+    {
+      "id": 4,
+      "ten": "Áo thun",
+      "gia": 150
+    },
+    {
+      "id": 6,
+      "ten": "áo",
+      "gia": 150000
+    }
+  ],
+  "loai-san-pham": [
+    {
+      "id": 1,
+      "loai": "Áo thun"
+    },
+    {
+      "id": 2,
+      "loai": "Áo polo"
+    },
+    {
+      "id": 4,
+      "loai": "Áo sơ mi"
+    },
+    {
+      "id": 5,
+      "loai": "Áo khoác"
+    },
+    {
+      "id": 6,
+      "loai": "Quần"
+    },
+    {
+      "id": 7,
+      "loai": "Phụ kiện"
+    },
+    {
+      "id": 8,
+      "loai": "quàn"
+    }
+  ],
+  "dangKy": [
+    {
+      "id": 1,
+      "username": "abc ",
+      "email": "abc@abc",
+      "password": "123",
+      "confirmPassword": "123"
+    },
+    {
+      "id": 2,
+      "username": "a",
+      "email": "a@a",
+      "password": "1",
+      "confirmPassword": "1"
+    },
+    {
+      "id": 3,
+      "username": "ab",
+      "email": "ab@ab",
+      "password": "123",
+      "confirmPassword": "123"
+    }
+  ]
+}
